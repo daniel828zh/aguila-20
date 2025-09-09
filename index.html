@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TropiPollo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f9f9f9;
+      color: #222;
+    }
+
+    /* Header tropical */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: linear-gradient(90deg, #00c853, #ffd600, #00bcd4);
+      color: white;
+    }
+    header h1 {
+      font-size: 1.8rem;
+      margin: 0;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #004d40;
+    }
+
+    /* Hero en dos columnas */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px;
+      background: #fffbe6;
+    }
+    .hero-text {
+      flex: 1;
+      padding: 20px;
+    }
+    .hero-text h2 {
+      font-size: 2.8rem;
+      color: #00c853;
+      margin-bottom: 20px;
+    }
+    .hero-text p {
+      font-size: 1.2rem;
+      color: #444;
+    }
+    .hero-img {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+    .hero-img img {
+      width: 90%;
+      border-radius: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    /* Menú circular */
+    .menu {
+      padding: 70px 30px;
+      text-align: center;
+      background: #e0f7fa;
+    }
+    .menu h2 {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: #ff6f00;
+    }
+    .burbujas {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .burbuja {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: white;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      transition: transform 0.3s;
+    }
+    .burbuja:hover {
+      transform: scale(1.08);
+    }
+    .burbuja img {
+      width: 100%;
+      height: 65%;
+      object-fit: cover;
+    }
+    .burbuja h3 {
+      margin: 10px 0 5px;
+      color: #00c853;
+    }
+    .burbuja p {
+      font-size: 0.9rem;
+      padding: 0 10px 10px;
+      color: #555;
+    }
+
+    /* Galería diagonal */
+    .galeria {
+      padding: 70px 30px;
+      background: #fff9c4;
+      text-align: center;
+    }
+    .galeria h2 {
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      color: #00bcd4;
+    }
+    .collage {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      transform: rotate(-2deg);
+    }
+    .collage img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      background: linear-gradient(90deg, #00bcd4, #ffd600, #00c853);
+      text-align: center;
+      padding: 20px;
+      color: #222;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌴 TropiPollo 🌴</h1>
+    <nav>
+      <a href="#menu">Menú</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Sabores Tropicales, Crocantes y Únicos</h2>
+      <p>Descubre un pollo frito con un giro fresco y jugoso, inspirado en la brisa del Caribe 🌞🌴.</p>
+    </div>
+    <div class="hero-img">
+      <img src="https://th.bing.com/th/id/R.3d2ce909c36c365c6d2123db702158bd?rik=boxcdOE0%2fv9TWg&pid=ImgRaw&r=0" alt="Pollo tropical">
+    </div>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Menú Tropical</h2>
+    <div class="burbujas">
+      <div class="burbuja">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.mgbrJNjqrH_Ta-WqXn2kwAHaEK?r=0&cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sabores Caribe">
+        <h3>Caribe Picante</h3>
+        <p>Pollo jugoso con un toque de ají tropical 🌶️.</p>
+      </div>
+      <div class="burbuja">
+        <img src="https://okdiario.com/img/2016/06/14/receta-de-pollo-frito-al-estilo-americano-1.jpg" alt="Pollo dulce">
+        <h3>Mango Honey</h3>
+        <p>Un baño de miel y mango fresco en cada bocado 🍯🥭.</p>
+      </div>
+      <div class="burbuja">
+        <img src="https://th.bing.com/th/id/R.3d2ce909c36c365c6d2123db702158bd?rik=boxcdOE0%2fv9TWg&pid=ImgRaw&r=0" alt="Pollo especial">
+        <h3>Coco Crunch</h3>
+        <p>Empanizado con coco rallado para un crocante tropical 🥥.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="galeria">
+    <h2>Collage de Sabor</h2>
+    <div class="collage">
+      <img src="https://th.bing.com/th/id/R.3d2ce909c36c365c6d2123db702158bd?rik=boxcdOE0%2fv9TWg&pid=ImgRaw&r=0" alt="Pollo Caribe">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.mgbrJNjqrH_Ta-WqXn2kwAHaEK?r=0&cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pollo tropical">
+      <img src="https://okdiario.com/img/2016/06/14/receta-de-pollo-frito-al-estilo-americano-1.jpg" alt="Pollo con coco">
+    </div>
+  </section>
+
+  <footer id="contacto">
+    © 2025 TropiPollo - Sabor que refresca 🌊🌴
+  </footer>
+
+</body>
+</html>
